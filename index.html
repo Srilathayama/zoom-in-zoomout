@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg">
+        <img id="image" src="https://images.pexels.com/photos/1212693/pexels-photo-1212693.jpeg?cs=srgb&dl=pexels-katie-burandt-1212693.jpg&fm=jpg" alt="Sample Image">
+        <div>
+            <button onclick="onIncBtn()">+</button>
+            <button onclick="onDecBtn()">-</button>
+        </div>
+        <p id="warning"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
